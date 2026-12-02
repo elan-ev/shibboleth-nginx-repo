@@ -8,29 +8,29 @@ Version: 1.0
 Architectures: amd64
 Components: non-free
 Description: This repository provides a build of Shibboleth auth request module for Nginx.
-Date: Tue, 01 Dec 2026 18:45:03 +0000
+Date: Wed, 02 Dec 2026 23:57:01 +0000
 MD5Sum:
- ad54615838e8dfcab907ddf5fb84c26e 528 non-free/binary-amd64/Packages
- de24c46863856e5056bf1e9f60b42050 376 non-free/binary-amd64/Packages.gz
+ 9a2c500ebc1711cfa32d5fbdbacccbf7 528 non-free/binary-amd64/Packages
+ 82db98547fa3f60a8f03e6ed9e1dc045 376 non-free/binary-amd64/Packages.gz
 SHA1:
- 0059a66dfadc3a5a4d61e643197bd94afd405d95 528 non-free/binary-amd64/Packages
- d00564d80ef999abd1e04d56eea9b08ac801cddc 376 non-free/binary-amd64/Packages.gz
+ 415b77cd5fa6f0268917c4358fbe31dc3dfa378d 528 non-free/binary-amd64/Packages
+ 314fe58682bc3460c1b59274c08e557313fb25f1 376 non-free/binary-amd64/Packages.gz
 SHA256:
- 2d2528176f0dcc40bea19d53855a1fc0480974428701953eef05c3e8062231c0 528 non-free/binary-amd64/Packages
- 785fb9a5ccc40a292ba01201fde65da5fdf4759653f29b235c7b9d0079306b16 376 non-free/binary-amd64/Packages.gz
+ fba6ea5e05bf656e5e76e25f4e2b8627b56ae5ebc25e90bfabda13096dc31fb3 528 non-free/binary-amd64/Packages
+ 1cec10ef0ba228e4ea431bd9393a6565ddee5a316da5077710af57965f3de325 376 non-free/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE+tfQOzhsifEILKfLehYWe/cdL5EFAmsPFa8ACgkQehYWe/cd
-L5HBzQ//b+5yS7RQy784/bCVpn9I4aI3G1Je2JLXmm/gtqzbDE6ZgvBgi1/ne2dH
-WCRKN+fGaV37NAYCsV2Xhbd/VOnaVC4TQlwKjCmp9eOdsmkyfYGYkP31WLIqm4+W
-DT2i1cU2Kmj7WmdCXqvML+yNjsOhpDj7cWqhBaW8HDlu8K9QHFAp8upHkUUz1b+C
-NqpuR8P7cbFc4JbEbDG1S/lBQs4YdYxE5HIqKHxE+C0oYM9lG14mzsaZTbO3It4k
-d/FpybDxiOEjH2wU0g39hxR0zNl8V4+r3iXQwIP19y9pKpgyJKj4vuMjxB82c8Sb
-A0vUdLJlzNkE83YlG+8rXehOosRmLyD+sXS6sh3ZmZJVWxVhaUjVyx9cNujP9N+M
-NYg6hx9OHJQRgh8t4IzCFvthbwcjUBGDUN7AGt9IHpg8dLr20bZwD6z68dwaxeFQ
-elzWijOPqCkqecIHV1wu7C202nnn4Oh1sONtWnsCfy0ZKd3Nv6dpu9tyqDGSj0rK
-N7qKNcSdxlzD3cd4/6C0g3Ouym/pYm0Tdsf1PZcpjokFzcYWWFflShV1xRuIlTzN
-zS/RdbEYjcPBzZhe5PYaaAyuFQ/Yclq2i5khyBo7ctpChx1Ez0YGKSfNaXh+bQz3
-OXvvCqMkY1ImlFAGv8865Z+qHzgCV4U9twHXc1zZeHdY41IRq0s=
-=HlSn
+iQIzBAEBCgAdFiEE+tfQOzhsifEILKfLehYWe/cdL5EFAmsQsE4ACgkQehYWe/cd
+L5Hf6A/+Pw8zQzgxSAXthEnRsMu+n5eEe9tyfmqL2betwq5EMAlQgAGu9EDWNPeV
+KdPjEpLns71Y4vitz1t3qzp613XusvA623awEnddWUHtfwY0XrkLTQu832qjMQA/
+mZXpVEV1/z9Z1kslJb+XrMtzYS2wLSEkO0lFOkFnGiJLugvTqNaRSRVOF9UbeXuo
+YilK8dQYOFTsBAxVxl1RTgzm1wzQVQzPloiQX7+wGWG5aW9pJAOLdOZ9u9XKws17
+V8AkUTMYXdMnQMaa2QgvbZgryI8CFbrsiIgqi6hGPhnKuGJ7richmulEVvYrQbuA
+1FzdOtWpWRwRORtw1dnNkVcBckqaihfaNMtl9lE2qlL/RZk5dR3+VmNLkBbF/LzB
+aojbFB0KF67DNowG9T9o/ekZE12ciLhZKJ4WZCbNBPTzAv8HdA6BAroe29Xz51ks
+3YlsFuFfSVUyBDiETW09d1Ulcm+xyidURcH23CqTnkjvcSwJvtl0KuaSE5ZACuTe
+KuqKwZFWNILH/sGq//kfiUgHRLRnO97Qh4Q1byxHDgoYkyXoGuBfL5FEHek4XiJp
+/7253tvH6lx2ZajPJZ8LlCguqL35ZhwvS+rg7GzIcBY8gWGJaC2sQdxFK/mwWi/6
+KjxCNUbZWf1hhaxsJW+4agi+A3xYvlgzzxAAc9Imm79+hFYOvXs=
+=RCbv
 -----END PGP SIGNATURE-----
