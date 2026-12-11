@@ -5,13 +5,13 @@ Version: 1.0
 Architectures: amd64
 Components: non-free
 Description: This repository provides a build of Shibboleth auth request module for Nginx.
-Date: Thu, 10 Dec 2026 16:45:49 +0000
+Date: Fri, 11 Dec 2026 18:00:55 +0000
 MD5Sum:
- 4397297728b418b2d8267e134b01c418 528 non-free/binary-amd64/Packages
- ac4972a91ff3c6ba2bfd0b82270da023 376 non-free/binary-amd64/Packages.gz
+ 50887c162b19af13db1db5d9aa93a561 528 non-free/binary-amd64/Packages
+ 2725fbbb7864a904298ed7d801ff5920 375 non-free/binary-amd64/Packages.gz
 SHA1:
- 969e763835af555ec7100c7b1e4cbf21a1211fc7 528 non-free/binary-amd64/Packages
- b10c45fe405e0efcd2d10cd2171665dde9a497e5 376 non-free/binary-amd64/Packages.gz
+ 790a66c3c2af7eb321400b7935dc8a43f0d7b14c 528 non-free/binary-amd64/Packages
+ e793e057adc92ff07f837679c7e5f3298696d098 375 non-free/binary-amd64/Packages.gz
 SHA256:
- e12060b4c0e098618ae8c4e75feaa178a47fb125214636ed782a3a0848abd1cb 528 non-free/binary-amd64/Packages
- 315bdb8fde78d1bf06516f7add54284ad7575cfe282a9e576e815b5cf9d4aa36 376 non-free/binary-amd64/Packages.gz
+ 0c136238c90c23a290cd824abb6b6ba2f02fe838729809323db2f66aef634691 528 non-free/binary-amd64/Packages
+ 6b7db155bc3070d1e05e0319e446c146f90163fa906aacfa43b3d1e1dc9ba088 375 non-free/binary-amd64/Packages.gz
