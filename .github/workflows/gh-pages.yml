@@ -35,6 +35,7 @@ jobs:
 
       - name: Create artifact
         run: |
+          chmod -R +rX "${{ github.workspace }}/repo" "${{ github.workspace }}/_site"
           tar --dereference --hard-dereference \
             -cvf "$RUNNER_TEMP/artifact.tar" \
             --exclude=.git --exclude=.github \
@@ -52,5 +53,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
-        with:
-          artifact_name: github-pages
