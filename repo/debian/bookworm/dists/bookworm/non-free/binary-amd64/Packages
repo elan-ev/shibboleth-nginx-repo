@@ -4,10 +4,10 @@ Architecture: amd64
 Maintainer: ELAN e.V. <helpdesk@elan-ev.de>
 Depends: nginx-common (>= 1.22.1)
 Filename: pool/non-free/libnginx-mod-http-shibboleth_1.22.1.2.0.2-1_amd64.deb
-Size: 32016
-MD5sum: 383ee3c4a9c9a2c45126cec776937a89
-SHA1: 926128a279008fd17ec5d6b9db95c43be457ff6d
-SHA256: 3be838e7beb27572600189b498189a207532703de4d07ec99a9305ca8ddad05e
+Size: 31996
+MD5sum: e1e84d0fdd877e126930f4172c82241f
+SHA1: f049c063d6084c478fd69ef0a7a7f12957b142b9
+SHA256: f916b41d111a88e4e8e81e4cf469285d2c46fb59d4981b556edd679b8da6d37e
 Homepage: https://github.com/nginx-shib/nginx-http-shibboleth
 Description: Shibboleth auth request module for Nginx
 
